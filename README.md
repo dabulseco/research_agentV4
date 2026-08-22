@@ -1,4 +1,4 @@
-# AI Research Agent v3
+# AI Research Agent v4
 
 A local, privacy-first autonomous research agent that plans, investigates, and writes long-form documents — all running on your machine with no cloud API required.
 
